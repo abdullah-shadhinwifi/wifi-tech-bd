@@ -1,0 +1,6 @@
+{
+  "name": "Have Relief Apartment",
+  "description": "Luxury serviced apartments and hotel suites for international travelers and tourists with real-time WhatsApp booking, Booking.com integration, interactive room tours, and admin management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

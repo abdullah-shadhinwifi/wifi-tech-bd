@@ -1,0 +1,581 @@
+{
+  "settings": {
+    "storeName": "ওয়াইফাই টেক বিডি",
+    "tagline": "স্মার্ট নেটওয়ার্কিং ও কম্পিউটার হার্ডওয়্যারের বিশ্বস্ত প্রতিষ্ঠান",
+    "description": "আইএসপি, কর্পোরেট অফিস, বাসা ও গেমিং সেটআপের জন্য ১০০% অরিজিনাল রাউটার, MikroTik ডিভাইস, গিগাবিট সুইচ, Cat6 কেবল, প্যাচ কর্ড, র‍্যাম, SSD/HDD এবং প্রফেশনাল নেটওয়ার্কিং টুলস সারাদেশে দ্রুত ডেলিভারিতে সরবরাহ করি।",
+    "announcementEnabled": true,
+    "announcementText": "৫,০০০ টাকার বেশি অর্ডারে সারাদেশে ফ্রি ডেলিভারি · প্রতিটি পণ্যে অফিসিয়াল ওয়ারেন্টি ও টেকনিক্যাল সাপোর্ট",
+    "heroTitle": "স্মার্ট নেটওয়ার্কিং ও সিকিউরিটি হার্ডওয়্যার",
+    "heroTitleEn": "Smart Networking & Security Gear",
+    "heroSubtitle": "রাউটার, সুইচ, কেবল, র‍্যাম, স্টোরেজ এবং IP/CCTV ক্যামেরা — এক বিশ্বস্ত স্টোরে।",
+    "heroSubtitleEn": "Routers, switches, cables, RAM, storage & IP/CCTV cameras — one trusted store.",
+    "heroImageUrl": "/images/hero-wifi-banner.jpg",
+    "heroBgImageUrl": "/images/hero-wifi-banner.jpg",
+    "heroBgColor": "#041A47",
+    "heroBgColorEnd": "#093E9E",
+    "heroTextColor": "#FFFFFF",
+    "heroShowSideImage": false,
+    "heroPrimaryCta": "সকল পণ্য দেখুন",
+    "heroPrimaryCtaEn": "Browse Products",
+    "heroSecondaryCta": "অর্ডার ট্র্যাক",
+    "heroSecondaryCtaEn": "Track Order",
+    "globalBgColor": "#F3F6FB",
+    "globalBgImageUrl": "",
+    "primaryColor": "#0B63F6",
+    "secondaryColor": "#041A47",
+    "trustItems": [
+      {
+        "title": "দ্রুত হোম ডেলিভারি",
+        "subtitle": "৳ ৫,০০০+ অর্ডারে ফ্রি ডেলিভারি",
+        "titleEn": "Fast Nationwide Delivery",
+        "subtitleEn": "Free shipping on ৳ 5,000+ orders"
+      },
+      {
+        "title": "ক্যাশ অন ডেলিভারি",
+        "subtitle": "পণ্য হাতে পেয়ে নিশ্চিত হয়ে পেমেন্ট করুন",
+        "titleEn": "Cash on Delivery",
+        "subtitleEn": "Inspect and pay safely upon arrival"
+      },
+      {
+        "title": "অফিসিয়াল ওয়ারেন্টি",
+        "subtitle": "প্রতিটি হার্ডওয়্যারে নির্ভরযোগ্য সাপোর্ট",
+        "titleEn": "Official Warranty",
+        "subtitleEn": "Dependable hardware support on every order"
+      },
+      {
+        "title": "১০০% অরিজিনাল পণ্য",
+        "subtitle": "আইএসপি ও অফিসের জন্য যাচাইকৃত মান",
+        "titleEn": "100% Genuine Gear",
+        "subtitleEn": "ISP-tested quality for homes & offices"
+      }
+    ],
+    "logoType": "image",
+    "logoUrl": "/images/wifi-tech-bd-logo.png",
+    "logoText": "WT",
+    "phone": "০১৭০০-০০০০০০",
+    "whatsappNumber": "+8801700000000",
+    "email": "support@wifitechbd.com",
+    "address": "লেভেল ৪, মাল্টিপ্ল্যান সেন্টার, নিউ এলিফ্যান্ট রোড, ঢাকা-১২০৫",
+    "businessHours": "শনি – বৃহস্পতি: সকাল ১০:০০ – রাত ৯:০০",
+    "deliveryFeeInsideDhakaBDT": 70,
+    "deliveryFeeOutsideDhakaBDT": 130,
+    "freeDeliveryThresholdBDT": 5000,
+    "bkashNumber": "০১৭০০-০০০০০০ (পার্সোনাল)",
+    "nagadNumber": "০১৭০০-০০০০০০ (পার্সোনাল)",
+    "bankDetails": "ব্যাংক নাম ও অ্যাকাউন্ট তথ্য অ্যাডমিন প্যানেল থেকে আপডেট করুন",
+    "facebookUrl": "https://www.facebook.com/",
+    "youtubeUrl": "https://www.youtube.com/",
+    "footerCopyright": "সর্বস্বত্ব সংরক্ষিত।"
+  },
+  "categories": [
+    {
+      "id": "cat-routers",
+      "name": "রাউটার ও এক্সেস পয়েন্ট",
+      "slug": "routers",
+      "description": "ডুয়াল-ব্যান্ড, ওয়াইফাই ৬ গিগাবিট রাউটার ও মেশ সিস্টেম",
+      "imageUrl": "/images/product-router.jpg",
+      "sortOrder": 1
+    },
+    {
+      "id": "cat-switches",
+      "name": "ওয়াইফাই ও নেটওয়ার্ক সুইচ",
+      "slug": "switches",
+      "description": "ম্যানেজড ও আনম্যানেজড গিগাবিট এবং PoE সুইচ",
+      "imageUrl": "/images/product-switch.jpg",
+      "sortOrder": 2
+    },
+    {
+      "id": "cat-cables",
+      "name": "ইথারনেট কেবল ও প্যাচ কর্ড",
+      "slug": "cables",
+      "description": "Cat6, Cat6A কেবল বক্স ও রেডিমেড RJ45 প্যাচ কর্ড",
+      "imageUrl": "/images/product-cable.jpg",
+      "sortOrder": 3
+    },
+    {
+      "id": "cat-storage",
+      "name": "র‍্যাম, হার্ড ডিস্ক ও এসএসডি",
+      "slug": "ram-storage",
+      "description": "DDR4/DDR5 র‍্যাম, NVMe SSD এবং সার্ভার/সিসিটিভি HDD",
+      "imageUrl": "/images/product-ram-ssd.jpg",
+      "sortOrder": 4
+    },
+    {
+      "id": "cat-tools",
+      "name": "ওয়াইফাই টুলস ও ইনস্ট্রুমেন্ট",
+      "slug": "wifi-tools",
+      "description": "ক্রিম্পিং টুল, কেবল টেস্টার, PoE ইনজেক্টর ও কনভার্টার",
+      "imageUrl": "/images/product-tools.jpg",
+      "sortOrder": 5
+    },
+    {
+      "id": "cat-cameras",
+      "name": "IP/CCTV ক্যামেরা ও NVR/DVR",
+      "slug": "cameras-security",
+      "description": "আইপি ক্যামেরা, সিসিটিভি ক্যামেরা, PoE NVR ও HD DVR রেকর্ডার",
+      "imageUrl": "/images/product-camera.jpg",
+      "sortOrder": 6
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-1",
+      "name": "AX1800 ডুয়াল-ব্যান্ড ওয়াইফাই ৬ গিগাবিট রাউটার",
+      "sku": "WTB-RTR-1800",
+      "categoryId": "cat-routers",
+      "brand": "TP-Link",
+      "priceBDT": 5450,
+      "compareAtPriceBDT": 6200,
+      "stock": 18,
+      "warranty": "১ বছর অফিসিয়াল ওয়ারেন্টি",
+      "unit": "পিস",
+      "featured": true,
+      "isActive": true,
+      "images": ["/images/product-router.jpg"],
+      "shortDescription": "৪টি হাই-গেইন অ্যান্টেনাসহ ফুল গিগাবিট ওয়াইফাই ৬ রাউটার, বড় বাসা ও অফিসের জন্য উপযোগী।",
+      "description": "উচ্চগতির ফাইবার ইন্টারনেট কানেকশনের জন্য তৈরি AX1800 ডুয়াল-ব্যান্ড ওয়াইফাই ৬ রাউটার। একসাথে ৩০+ ডিভাইস ল্যাগ-ফ্রি সংযুক্ত রাখা যায়। এতে OFDMA এবং MU-MIMO প্রযুক্তি থাকায় গেমিং, ৪কে স্ট্রিমিং ও অফিস মিটিংয়ে স্থিতিশীল স্পিড পাওয়া যায়।",
+      "specs": [
+        { "label": "স্পিড", "value": "১৮০০ Mbps (5GHz: 1201 + 2.4GHz: 574)" },
+        { "label": "পোর্ট", "value": "১× গিগাবিট WAN, ৪× গিগাবিট LAN" },
+        { "label": "অ্যান্টেনা", "value": "৪× হাই-গেইন ফিক্সড অ্যান্টেনা" },
+        { "label": "কভারেজ", "value": "প্রায় ২,২০০ বর্গফুট" }
+      ],
+      "createdAt": "2026-12-20T10:00:00.000Z"
+    },
+    {
+      "id": "prod-2",
+      "name": "AC1200 ডুয়াল-ব্যান্ড গিগাবিট ওয়্যারলেস রাউটার",
+      "sku": "WTB-RTR-1200",
+      "categoryId": "cat-routers",
+      "brand": "Mercusys",
+      "priceBDT": 2650,
+      "compareAtPriceBDT": 3100,
+      "stock": 25,
+      "warranty": "১ বছর রিপ্লেসমেন্ট ওয়ারেন্টি",
+      "unit": "পিস",
+      "featured": false,
+      "isActive": true,
+      "images": ["/images/product-router.jpg"],
+      "shortDescription": "বাজেট ফ্রেন্ডলি ডুয়াল-ব্যান্ড রাউটার, ১–৩ রুমের বাসার জন্য আদর্শ।",
+      "description": "প্রতিদিনের ইন্টারনেট ব্যবহার, অনলাইন ক্লাস এবং ইউটিউব স্ট্রিমিংয়ের জন্য নির্ভরযোগ্য AC1200 ডুয়াল-ব্যান্ড রাউটার। ২.৪ গিগাহার্টজ ও ৫ গিগাহার্টজ দুটি ব্যান্ডেই শক্তিশালী সিগন্যাল প্রদান করে।",
+      "specs": [
+        { "label": "স্পিড", "value": "১২০০ Mbps (5GHz: 867 + 2.4GHz: 300)" },
+        { "label": "পোর্ট", "value": "১× WAN, ৩× গিগাবিট LAN" },
+        { "label": "সিকিউরিটি", "value": "WPA2 / WPA3 এনক্রিপশন" }
+      ],
+      "createdAt": "2026-12-21T10:00:00.000Z"
+    },
+    {
+      "id": "prod-3",
+      "name": "AX3000 প্রো মেশ-রেডি গেমিং ওয়াইফাই ৬ রাউটার",
+      "sku": "WTB-RTR-3000",
+      "categoryId": "cat-routers",
+      "brand": "Tenda",
+      "priceBDT": 7950,
+      "compareAtPriceBDT": 8800,
+      "stock": 9,
+      "warranty": "২ বছর অফিসিয়াল ওয়ারেন্টি",
+      "unit": "পিস",
+      "featured": true,
+      "isActive": true,
+      "images": ["/images/hero-network.jpg"],
+      "shortDescription": "১৬০ MHz ব্যান্ডউইথ ও ডুয়াল-কোর প্রসেসরসমৃদ্ধ সুপার ফাস্ট রাউটার।",
+      "description": "আইএসপি লাইনের সর্বোচ্চ গতি নিশ্চিত করতে এবং ফ্ল্যাট বা ডুপ্লেক্স বাসায় নিরবচ্ছিন্ন মেশ নেটওয়ার্ক তৈরি করতে AX3000 একটি চমৎকার পছন্দ।",
+      "specs": [
+        { "label": "ব্যান্ডউইথ", "value": "১৬০ MHz চ্যানেল সাপোর্ট" },
+        { "label": "স্পিড", "value": "৩০০০ Mbps পর্যন্ত" },
+        { "label": "ফিচার", "value": "EasyMesh ও VPN সাপোর্ট" }
+      ],
+      "createdAt": "2026-12-22T10:00:00.000Z"
+    },
+    {
+      "id": "prod-4",
+      "name": "৮-পোর্ট গিগাবিট PoE+ ম্যানেজড নেটওয়ার্ক সুইচ",
+      "sku": "WTB-SWT-8POE",
+      "categoryId": "cat-switches",
+      "brand": "MikroTik",
+      "priceBDT": 6850,
+      "compareAtPriceBDT": 7600,
+      "stock": 14,
+      "warranty": "১ বছর অফিসিয়াল ওয়ারেন্টি",
+      "unit": "পিস",
+      "featured": true,
+      "isActive": true,
+      "images": ["/images/product-switch.jpg"],
+      "shortDescription": "ব্রাশড মেটাল বডির ৮-পোর্ট গিগাবিট PoE সুইচ — IP ক্যামেরা ও AP সেটআপের জন্য।",
+      "description": "সিসিটিভি IP ক্যামেরা, সিলিং ওয়াইফাই এক্সেস পয়েন্ট এবং অফিস ল্যান ডিস্ট্রিবিউশনের জন্য মজবুত মেটাল এনক্লোজারের ৮-পোর্ট গিগাবিট PoE+ সুইচ। VLAN ও QoS ম্যানেজমেন্ট সুবিধাযুক্ত।",
+      "specs": [
+        { "label": "পোর্ট সংখ্যা", "value": "৮× গিগাবিট RJ45 (সবগুলো PoE+)" },
+        { "label": "PoE বাজেট", "value": "১২৫ ওয়াট" },
+        { "label": "বডি", "value": "হেভি-ডিউটি মেটাল কেসিং" },
+        { "label": "ম্যানেজমেন্ট", "value": "VLAN, QoS, IGMP Snooping" }
+      ],
+      "createdAt": "2026-12-23T10:00:00.000Z"
+    },
+    {
+      "id": "prod-5",
+      "name": "৫-পোর্ট গিগাবিট আনম্যানেজড ডেস্কটপ সুইচ",
+      "sku": "WTB-SWT-5G",
+      "categoryId": "cat-switches",
+      "brand": "D-Link",
+      "priceBDT": 1450,
+      "compareAtPriceBDT": 1700,
+      "stock": 35,
+      "warranty": "১ বছর ওয়ারেন্টি",
+      "unit": "পিস",
+      "featured": false,
+      "isActive": true,
+      "images": ["/images/product-switch.jpg"],
+      "shortDescription": "প্লাগ-অ্যান্ড-প্লে ১০/১০০/১০০০ Mbps ডেস্কটপ সুইচ, বাসা ও ছোট অফিসের জন্য।",
+      "description": "কোনো কনফিগারেশন ছাড়াই একটি রাউটার লাইন থেকে ৫টি কম্পিউটার বা স্মার্ট টিভিতে দ্রুতগতির ল্যান সংযোগ দেওয়ার জন্য আদর্শ।",
+      "specs": [
+        { "label": "পোর্ট", "value": "৫× ১০/১০০/১০০০ Mbps" },
+        { "label": "ইনস্টলেশন", "value": "প্লাগ-অ্যান্ড-প্লে" },
+        { "label": "কুলিং", "value": "সাইলেন্ট ফ্যানলেস ডিজাইন" }
+      ],
+      "createdAt": "2026-12-23T12:00:00.000Z"
+    },
+    {
+      "id": "prod-6",
+      "name": "Cat6 UTP সলিড কপার ইথারনেট কেবল (১০০ মিটার)",
+      "sku": "WTB-CBL-100M",
+      "categoryId": "cat-cables",
+      "brand": "D-Link",
+      "priceBDT": 3200,
+      "compareAtPriceBDT": 3600,
+      "stock": 22,
+      "warranty": "অরিজিনাল পণ্য গ্যারান্টি",
+      "unit": "রোল",
+      "featured": true,
+      "isActive": true,
+      "images": ["/images/product-cable.jpg"],
+      "shortDescription": "১০০% কপার কন্ডাক্টর Cat6 গিগাবিট কেবল রোল — ইনডোর ও অফিস ওয়্যারিং।",
+      "description": "লং-ডিস্ট্যান্স গিগাবিট ইন্টারনেট ও PoE ক্যামেরা লাইনের জন্য নির্ভরযোগ্য Cat6 ২৩ AWG সলিড কপার কেবল। কম সিগন্যাল লস ও টেকসই পিভিসি জ্যাকেট।",
+      "specs": [
+        { "label": "দৈর্ঘ্য", "value": "১০০ মিটার (প্রায় ৩২৮ ফুট)" },
+        { "label": "ক্যাটাগরি", "value": "Cat6 UTP 23AWG" },
+        { "label": "স্পিড সাপোর্ট", "value": "১ Gbps (২৫০ MHz)" }
+      ],
+      "createdAt": "2026-12-24T10:00:00.000Z"
+    },
+    {
+      "id": "prod-7",
+      "name": "ব্রেইডেড Cat6A RJ45 প্যাচ কর্ড কেবল (৫ মিটার)",
+      "sku": "WTB-PCD-5M",
+      "categoryId": "cat-cables",
+      "brand": "Ugreen",
+      "priceBDT": 550,
+      "compareAtPriceBDT": 680,
+      "stock": 60,
+      "warranty": "৬ মাস রিপ্লেসমেন্ট ওয়ারেন্টি",
+      "unit": "পিস",
+      "featured": false,
+      "isActive": true,
+      "images": ["/images/product-cable.jpg"],
+      "shortDescription": "গোল্ড-প্লেটেড RJ45 কানেক্টরসহ ১০ Gbps রেডিমেড প্যাচ কর্ড।",
+      "description": "রাউটার থেকে পিসি, ল্যাপটপ, কনসোল বা সুইচে সরাসরি স্থিতিশীল সংযোগ দেওয়ার জন্য নাইলন ব্রেইডেড প্যাচ কর্ড। জট বাঁধে না ও দীর্ঘস্থায়ী।",
+      "specs": [
+        { "label": "দৈর্ঘ্য", "value": "৫ মিটার" },
+        { "label": "কানেক্টর", "value": "গোল্ড-প্লেটেড RJ45" },
+        { "label": "ব্যান্ডউইথ", "value": "১০ Gbps / ৫০০ MHz" }
+      ],
+      "createdAt": "2026-12-24T14:00:00.000Z"
+    },
+    {
+      "id": "prod-8",
+      "name": "১৬ জিবি DDR4 ৩২০০MHz ডেস্কটপ র‍্যাম (হিটসিংক)",
+      "sku": "WTB-RAM-16G",
+      "categoryId": "cat-storage",
+      "brand": "Corsair",
+      "priceBDT": 4650,
+      "compareAtPriceBDT": 5100,
+      "stock": 16,
+      "warranty": "লাইফটাইম লিমিটেড ওয়ারেন্টি",
+      "unit": "পিস",
+      "featured": true,
+      "isActive": true,
+      "images": ["/images/product-ram-ssd.jpg"],
+      "shortDescription": "অ্যালুমিনিয়াম হিটসিংকসহ হাই-স্পিড ১৬ জিবি DDR4 ডেস্কটপ মেমোরি মডিউল।",
+      "description": "মাল্টিটাস্কিং, ভার্চুয়াল সার্ভার, ভিডিও এডিটিং ও গেমিং পিসির গতি বাড়াতে অরিজিনাল DDR4 ৩২০০ MHz র‍্যাম। XMP ২.০ সাপোর্টেড।",
+      "specs": [
+        { "label": "ক্যাপাসিটি", "value": "১৬ জিবি (1×16GB)" },
+        { "label": "বাস স্পিড", "value": "DDR4 3200 MHz" },
+        { "label": "ল্যাটেন্সি", "value": "CL16" },
+        { "label": "কুলিং", "value": "অ্যালুমিনিয়াম হিটসিংক" }
+      ],
+      "createdAt": "2026-12-25T10:00:00.000Z"
+    },
+    {
+      "id": "prod-9",
+      "name": "১ টেরাবাইট NVMe M.2 PCIe Gen4 SSD",
+      "sku": "WTB-SSD-1TB",
+      "categoryId": "cat-storage",
+      "brand": "Samsung",
+      "priceBDT": 7450,
+      "compareAtPriceBDT": 8200,
+      "stock": 12,
+      "warranty": "৩ বছর অফিসিয়াল ওয়ারেন্টি",
+      "unit": "পিস",
+      "featured": false,
+      "isActive": true,
+      "images": ["/images/product-ram-ssd.jpg"],
+      "shortDescription": "আলট্রা-ফাস্ট বুট ও ফাইল ট্রান্সফারের জন্য ১ TB NVMe M.2 SSD।",
+      "description": "উইন্ডোজ বুট টাইম কয়েক সেকেন্ডে নামিয়ে আনতে এবং বড় ফাইল দ্রুত লোড করতে উচ্চগতির ১ টেরাবাইট NVMe Gen4 SSD।",
+      "specs": [
+        { "label": "ক্যাপাসিটি", "value": "১ টেরাবাইট (1TB)" },
+        { "label": "ইন্টারফেস", "value": "PCIe 4.0 x4 NVMe M.2 2280" },
+        { "label": "রিড স্পিড", "value": "৫,০০০ MB/s পর্যন্ত" }
+      ],
+      "createdAt": "2026-12-26T10:00:00.000Z"
+    },
+    {
+      "id": "prod-10",
+      "name": "২ টেরাবাইট SATA ৩.৫″ হার্ড ডিস্ক ড্রাইভ (HDD)",
+      "sku": "WTB-HDD-2TB",
+      "categoryId": "cat-storage",
+      "brand": "Western Digital",
+      "priceBDT": 6200,
+      "compareAtPriceBDT": 6750,
+      "stock": 11,
+      "warranty": "২ বছর অফিসিয়াল ওয়ারেন্টি",
+      "unit": "পিস",
+      "featured": false,
+      "isActive": true,
+      "images": ["/images/product-ram-ssd.jpg"],
+      "shortDescription": "সিসিটিভি DVR/NVR, ডেস্কটপ ও ব্যাকআপ স্টোরেজের জন্য ২TB SATA HDD।",
+      "description": "২৪/৭ নিরবচ্ছিন্ন ডেটা সংরক্ষণ, অফিস ফাইল ব্যাকআপ এবং সিসিটিভি রেকর্ডিংয়ের জন্য নির্ভরযোগ্য ২ টেরাবাইট SATA হার্ড ডিস্ক।",
+      "specs": [
+        { "label": "ক্যাপাসিটি", "value": "২ টেরাবাইট (2TB)" },
+        { "label": "ইন্টারফেস", "value": "SATA 6Gb/s" },
+        { "label": "ক্যাশ", "value": "২৫৬ MB" }
+      ],
+      "createdAt": "2026-12-26T14:00:00.000Z"
+    },
+    {
+      "id": "prod-11",
+      "name": "প্রফেশনাল RJ45 ক্রিম্পিং টুল ও LAN কেবল টেস্টার কিট",
+      "sku": "WTB-TLS-KIT",
+      "categoryId": "cat-tools",
+      "brand": "Pro'sKit",
+      "priceBDT": 2150,
+      "compareAtPriceBDT": 2500,
+      "stock": 28,
+      "warranty": "৬ মাস সার্ভিস ওয়ারেন্টি",
+      "unit": "সেট",
+      "featured": true,
+      "isActive": true,
+      "images": ["/images/product-tools.jpg"],
+      "shortDescription": "ISP টেকনিশিয়ানদের জন্য ক্রিম্পার, ডিজিটাল কেবল টেস্টার ও RJ45 কানেক্টর প্যাক।",
+      "description": "নতুন ল্যান কেবল তৈরি ও ফল্ট চেক করার সম্পূর্ণ কম্বো সেট। এতে হেভি-ডিউটি পাস-থ্রু ক্রিম্পিং টুল, ১–৮ পিন কেবল টেস্টার এবং ২০টি ট্রান্সপারেন্ট RJ45 কানেক্টর রয়েছে।",
+      "specs": [
+        { "label": "অন্তর্ভুক্ত আইটেম", "value": "ক্রিম্পার, টেস্টার, ২০× RJ45 প্লাগ" },
+        { "label": "সাপোর্ট", "value": "Cat5e / Cat6 / Cat6A RJ45" },
+        { "label": "বডি", "value": "হাই-কার্বন স্টিল ও নন-স্লিপ গ্রিপ" }
+      ],
+      "createdAt": "2026-12-27T10:00:00.000Z"
+    },
+    {
+      "id": "prod-12",
+      "name": "গিগাবিট ৪৮V PoE ইনজেক্টর অ্যাডাপ্টার",
+      "sku": "WTB-TLS-POE",
+      "categoryId": "cat-tools",
+      "brand": "Ubiquiti",
+      "priceBDT": 1350,
+      "compareAtPriceBDT": 1600,
+      "stock": 40,
+      "warranty": "৬ মাস ওয়ারেন্টি",
+      "unit": "পিস",
+      "featured": false,
+      "isActive": true,
+      "images": ["/images/product-tools.jpg"],
+      "shortDescription": "আউটডোর রাউটার, CPE ও সিলিং এক্সেস পয়েন্টে এক কেবলে পাওয়ার ও ডেটা।",
+      "description": "১০০ মিটার দূরত্ব পর্যন্ত সিঙ্গেল ইথারনেট কেবলের মাধ্যমে পাওয়ার ও গিগাবিট ডেটা সরবরাহ করার জন্য সার্জ প্রটেক্টেড PoE ইনজেক্টর।",
+      "specs": [
+        { "label": "আউটপুট", "value": "৪৮V DC · ০.৫A গিগাবিট" },
+        { "label": "পোর্ট", "value": "১× Data In, ১× Data+Power Out" },
+        { "label": "সুরক্ষা", "value": "ওভার-কারেন্ট ও সার্জ প্রটেকশন" }
+      ],
+      "createdAt": "2026-12-28T10:00:00.000Z"
+    },
+    {
+      "id": "prod-13",
+      "name": "Hikvision 2MP বুলেট IP ক্যামেরা (স্মার্ট ডুয়াল-লাইট)",
+      "sku": "WTB-CAM-H2MP",
+      "categoryId": "cat-cameras",
+      "brand": "Hikvision",
+      "priceBDT": 3650,
+      "compareAtPriceBDT": 4100,
+      "stock": 24,
+      "warranty": "১ বছর অফিসিয়াল ওয়ারেন্টি",
+      "unit": "পিস",
+      "featured": true,
+      "isActive": true,
+      "images": ["/images/product-camera.jpg"],
+      "shortDescription": "ইনডোর ও আউটডোর নিরাপত্তার জন্য নাইট-ভিশনসহ ১০৮০p PoE বুলেট IP ক্যামেরা।",
+      "description": "স্পষ্ট ফুল HD ভিডিও ও রাতের অন্ধকারে রঙিন ফুটেজ ধারণে সক্ষম স্মার্ট ডুয়াল-লাইট আউটডোর বুলেট IP ক্যামেরা। IP67 ওয়াটারপ্রুফ বডি হওয়ায় রোদ-বৃষ্টিতে নিশ্চিন্তে ব্যবহার করা যায়।",
+      "specs": [
+        { "label": "রেজোলিউশন", "value": "২MP (1920 × 1080) ফুল HD" },
+        { "label": "নাইট ভিশন", "value": "৩০ মিটার IR ও স্মার্ট লাইট" },
+        { "label": "পাওয়ার", "value": "PoE (802.3af) / 12V DC" },
+        { "label": "সুরক্ষা", "value": "IP67 ওয়াটার ও ডাস্ট রেজিস্ট্যান্ট" }
+      ],
+      "createdAt": "2026-12-29T08:00:00.000Z"
+    },
+    {
+      "id": "prod-14",
+      "name": "Dahua 4MP ফুল-কালার ডোম IP ক্যামেরা",
+      "sku": "WTB-CAM-D4MP",
+      "categoryId": "cat-cameras",
+      "brand": "Dahua",
+      "priceBDT": 4850,
+      "compareAtPriceBDT": 5400,
+      "stock": 16,
+      "warranty": "১ বছর অফিসিয়াল ওয়ারেন্টি",
+      "unit": "পিস",
+      "featured": true,
+      "isActive": true,
+      "images": ["/images/product-camera.jpg"],
+      "shortDescription": "অফিস, দোকান ও বাসার ইনডোর মনিটরিংয়ের জন্য ক্রিস্টাল ক্লিয়ার ৪MP ডোম ক্যামেরা।",
+      "description": "২৪ ঘণ্টা রঙিন ভিডিও ধারণ ও ইনবিল্ট মাইক্রোফোনসহ আধুনিক ৪MP ডোম IP ক্যামেরা। মোবাইল অ্যাপ থেকে লাইভ ভিউ ও মোশন অ্যালার্ট দেখা যায়।",
+      "specs": [
+        { "label": "রেজোলিউশন", "value": "৪MP QHD (2560 × 1440)" },
+        { "label": "অডিও", "value": "বিল্ট-ইন হাই-সেন্সিটিভিটি মাইক" },
+        { "label": "কম্প্রেশন", "value": "Smart H.265+" },
+        { "label": "সাপোর্ট", "value": "PoE ও ONVIF কম্প্যাটিবল" }
+      ],
+      "createdAt": "2026-12-29T09:00:00.000Z"
+    },
+    {
+      "id": "prod-15",
+      "name": "Hikvision ৮-চ্যানেল ১০৮০p PoE NVR রেকর্ডার",
+      "sku": "WTB-NVR-8CH",
+      "categoryId": "cat-cameras",
+      "brand": "Hikvision",
+      "priceBDT": 9200,
+      "compareAtPriceBDT": 10500,
+      "stock": 9,
+      "warranty": "১ বছর অফিসিয়াল ওয়ারেন্টি",
+      "unit": "পিস",
+      "featured": false,
+      "isActive": true,
+      "images": ["/images/product-camera.jpg"],
+      "shortDescription": "একসাথে ৮টি IP ক্যামেরা সরাসরি PoE পোর্টে যুক্ত ও ২৪/৭ রেকর্ডিংয়ের জন্য।",
+      "description": "সহজ প্লাগ-অ্যান্ড-প্লে সেটআপসহ ৮-চ্যানেল নেটওয়ার্ক ভিডিও রেকর্ডার। এতে ৬TB পর্যন্ত হার্ড ডিস্ক সাপোর্ট, HDMI/VGA আউটপুট এবং মোবাইল লাইভ ভিউ সুবিধা আছে।",
+      "specs": [
+        { "label": "চ্যানেল", "value": "৮× IP ক্যামেরা (৮× PoE পোর্ট)" },
+        { "label": "সর্বোচ্চ স্টোরেজ", "value": "১× SATA (৬TB পর্যন্ত)" },
+        { "label": "আউটপুট", "value": "HDMI (4K) এবং VGA" },
+        { "label": "রিমোট ভিউ", "value": "Hik-Connect মোবাইল অ্যাপ" }
+      ],
+      "createdAt": "2026-12-29T10:00:00.000Z"
+    },
+    {
+      "id": "prod-16",
+      "name": "Dahua ৪-চ্যানেল ১০৮০p Penta-brid DVR (XVR)",
+      "sku": "WTB-DVR-4CH",
+      "categoryId": "cat-cameras",
+      "brand": "Dahua",
+      "priceBDT": 4400,
+      "compareAtPriceBDT": 4950,
+      "stock": 14,
+      "warranty": "১ বছর অফিসিয়াল ওয়ারেন্টি",
+      "unit": "পিস",
+      "featured": false,
+      "isActive": true,
+      "images": ["/images/product-camera.jpg"],
+      "shortDescription": "সিসিটিভি (HDCVI/TVI/AHD) ও অতিরিক্ত IP ক্যামেরা একসাথে চালানোর কম্প্যাক্ট DVR।",
+      "description": "ছোট অফিস, বাসা বা শোরুমের জন্য সাশ্রয়ী ৪-চ্যানেল স্মার্ট XVR। AI মোশন ডিটেকশনসহ অ্যানালগ ও IP উভয় ক্যামেরা সাপোর্ট করে।",
+      "specs": [
+        { "label": "চ্যানেল", "value": "৪× BNC + ১× IP (মোট ৫টি)" },
+        { "label": "কম্প্রেশন", "value": "AI Coding / Smart H.265+" },
+        { "label": "স্টোরেজ", "value": "১× SATA (৬TB পর্যন্ত)" },
+        { "label": "অ্যাপ সাপোর্ট", "value": "DMSS iOS ও Android" }
+      ],
+      "createdAt": "2026-12-29T11:00:00.000Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "WTB-1041",
+      "createdAt": "2026-12-28T09:15:00.000Z",
+      "customerName": "তানভীর আহমেদ",
+      "customerPhone": "01711223344",
+      "customerEmail": "tanvir@example.com",
+      "district": "ঢাকা",
+      "address": "বাসা ১২, রোড ৫, মিরপুর ১০, ঢাকা",
+      "deliveryZone": "inside_dhaka",
+      "deliveryFeeBDT": 0,
+      "subtotalBDT": 5450,
+      "totalBDT": 5450,
+      "paymentMethod": "Cash on Delivery",
+      "paymentSenderRef": "",
+      "notes": "অফিস টাইমে কল দিয়ে ডেলিভারি দিবেন।",
+      "items": [
+        {
+          "productId": "prod-1",
+          "name": "AX1800 ডুয়াল-ব্যান্ড ওয়াইফাই ৬ গিগাবিট রাউটার",
+          "sku": "WTB-RTR-1800",
+          "unitPriceBDT": 5450,
+          "quantity": 1,
+          "imageUrl": "/images/product-router.jpg"
+        }
+      ],
+      "status": "Confirmed"
+    },
+    {
+      "id": "WTB-1042",
+      "createdAt": "2026-12-29T14:40:00.000Z",
+      "customerName": "মাহমুদুল হাসান",
+      "customerPhone": "01819556677",
+      "customerEmail": "",
+      "district": "চট্টগ্রাম",
+      "address": "আগ্রাবাদ সি/এ, চট্টগ্রাম",
+      "deliveryZone": "outside_dhaka",
+      "deliveryFeeBDT": 130,
+      "subtotalBDT": 2700,
+      "totalBDT": 2830,
+      "paymentMethod": "bKash",
+      "paymentSenderRef": "TRX9A82K1L",
+      "notes": "দ্রুত কুরিয়ারে পাঠাবেন।",
+      "items": [
+        {
+          "productId": "prod-11",
+          "name": "প্রফেশনাল RJ45 ক্রিম্পিং টুল ও LAN কেবল টেস্টার কিট",
+          "sku": "WTB-TLS-KIT",
+          "unitPriceBDT": 2150,
+          "quantity": 1,
+          "imageUrl": "/images/product-tools.jpg"
+        },
+        {
+          "productId": "prod-7",
+          "name": "ব্রেইডেড Cat6A RJ45 প্যাচ কর্ড কেবল (৫ মিটার)",
+          "sku": "WTB-PCD-5M",
+          "unitPriceBDT": 550,
+          "quantity": 1,
+          "imageUrl": "/images/product-cable.jpg"
+        }
+      ],
+      "status": "Pending"
+    }
+  ],
+  "analytics": {
+    "totalVisitors": 328,
+    "totalOrders": 2,
+    "whatsappClicks": 47,
+    "recentActivity": [
+      {
+        "id": "act-2",
+        "action": "নতুন অর্ডার",
+        "details": "WTB-1042 · মাহমুদুল হাসান (চট্টগ্রাম) · ৳ ২,৮৩০",
+        "timestamp": "2026-12-29T14:40:00.000Z"
+      },
+      {
+        "id": "act-1",
+        "action": "নতুন অর্ডার",
+        "details": "WTB-1041 · তানভীর আহমেদ (ঢাকা) · ৳ ৫,৪৫০",
+        "timestamp": "2026-12-28T09:15:00.000Z"
+      }
+    ]
+  },
+  "adminCredentials": null
+}

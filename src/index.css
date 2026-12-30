@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Hind Siliguri", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Hind Siliguri", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-brand-navy: #041A47;
+  --color-brand-royal: #072B7A;
+  --color-brand-blue: #0B63F6;
+  --color-brand-cyan: #0EA5E9;
+  --color-brand-red: #E11D2E;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #F3F6FB;
+    color: #0B1933;
+  }
+
+  h1, h2, h3, h4 {
+    text-wrap: balance;
+  }
+
+  button:not(:disabled),
+  a[href],
+  select {
+    cursor: pointer;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #0B63F6;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.hero-tech-bg {
+  background-color: #041A47;
+  background-image:
+    radial-gradient(circle at 82% 24%, rgba(14, 165, 233, 0.28) 0%, rgba(11, 99, 246, 0.14) 28%, transparent 56%),
+    radial-gradient(circle at 12% 86%, rgba(11, 99, 246, 0.22) 0%, transparent 45%),
+    linear-gradient(128deg, #031233 0%, #05215C 55%, #093E9E 100%);
+}
+
+.hero-grid-overlay {
+  background-image:
+    linear-gradient(rgba(148, 197, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 197, 255, 0.06) 1px, transparent 1px);
+  background-size: 38px 38px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
